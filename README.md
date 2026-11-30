@@ -5,6 +5,7 @@ A modern, full-stack personal habit tracker application with a modern emerald gr
 The application is **100% personal and private**: zero login, registration, or onboarding required. You open the app and immediately start tracking your habits with instant local persistence and optional background synchronization with a dedicated Node.js + Express + MongoDB backend.
 
 ---
+
 ## 🛠️ Technology Stack
 
 | Component | Technology | Purpose |
