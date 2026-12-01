@@ -64,6 +64,7 @@ graph TD
 - Real-time daily progress ring updating immediately upon checking off habits.
 - Streak summary card tracking current and longest streaks.
 - Scheduled habits for today with instant completion checkboxes and progress bars.
+- Automatic 12:00 AM midnight daily habit reset with full completion history and streak preservation.
 - Quick actions bar for fast access to common tasks.
 - Contextual motivational quotes based on daily completion rate.
 
