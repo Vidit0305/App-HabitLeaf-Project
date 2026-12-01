@@ -76,4 +76,14 @@ class DateFormatter {
       return null;
     }
   }
+
+  /// Returns a [DateTime] normalized to local midnight (00:00:00) for the given [date].
+  static DateTime startOfDay(DateTime date) {
+    return DateTime(date.year, date.month, date.day);
+  }
+
+  /// Returns the total number of calendar days in the specified [year] and [month] (1-12).
+  static int daysInMonth(int year, int month) {
+    return DateTime(year, month + 1, 0).day;
+  }
 }
